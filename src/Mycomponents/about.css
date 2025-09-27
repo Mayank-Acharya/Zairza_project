@@ -1,0 +1,21 @@
+.about1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    text-underline-offset: 10px black;
+    color: rgb(126, 249, 136);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    margin-bottom: 30px;
+    
+}
+.about{
+    
+    text-decoration: solid;
+    text-shadow: 10px;
+    margin: 20px;
+
+}
+.about2{
+    color: rgb(150, 252, 252);
+}
